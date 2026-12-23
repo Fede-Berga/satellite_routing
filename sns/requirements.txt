@@ -3,7 +3,7 @@ charset-normalizer==3.3.2
 contourpy==1.2.0
 cycler==0.12.1
 Cython==3.0.5
-fonttools==4.44.0
+fonttools==4.60.2
 idna==3.4
 iniconfig==2.0.0
 kiwisolver==1.4.5
