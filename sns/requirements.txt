@@ -4,7 +4,7 @@ contourpy==1.2.0
 cycler==0.12.1
 Cython==3.0.5
 fonttools==4.44.0
-idna==3.4
+idna==3.15
 iniconfig==2.0.0
 kiwisolver==1.4.5
 matplotlib==3.8.1
